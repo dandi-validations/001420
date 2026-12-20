@@ -1,0 +1,46 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:47:52,785 [    INFO] Validating 13 files
+2026-12-20 12:48:03,865 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:04,940 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:05,032 [    INFO] [1/13] sub-MG230907/sub-MG230907_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:05,103 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:05,356 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:05,614 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:05,888 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:05,990 [    INFO] [2/13] sub-MG240405/sub-MG240405_ses-clicks2_ecephys+image.nwb: 7 issues
+2026-12-20 12:48:06,229 [    INFO] [3/13] sub-HK210329B/sub-HK210329B_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:06,249 [    INFO] [4/13] sub-MG240314/sub-MG240314_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:06,254 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:06,462 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:06,653 [    INFO] [5/13] sub-MG240405/sub-MG240405_ses-clicks1_ecephys+image.nwb: 7 issues
+2026-12-20 12:48:06,946 [    INFO] [6/13] sub-MG230912/sub-MG230912_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:07,189 [    INFO] [7/13] sub-MG241017/sub-MG241017_ses-clicks1_ecephys+image.nwb: 9 issues
+2026-12-20 12:48:07,547 [    INFO] [8/13] sub-MG240328/sub-MG240328_ses-clicks1_ecephys+image.nwb: 9 issues
+2026-12-20 12:48:07,636 [    INFO] [9/13] sub-HK210328B/sub-HK210328B_ses-clicks1_ecephys+image.nwb: 7 issues
+2026-12-20 12:48:08,973 [    INFO] [10/13] sub-MG231211/sub-MG231211_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:09,172 [    INFO] [11/13] sub-HK230827/sub-HK230827_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:09,642 [    INFO] [12/13] sub-MG240222/sub-MG240222_ses-clicks1_ecephys+image.nwb: 8 issues
+2026-12-20 12:48:09,719 [    INFO] [13/13] sub-MG240616B/sub-MG240616B_ses-clicks1_ecephys+image.nwb: 10 issues
+2026-12-20 12:48:10,930 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 118
+By severity:
+  ERROR: 26
+  WARNING: 79
+  INFO: 13
+By validator:
+  nwbinspector: 105
+  dandi: 13
+By standard:
+  N/A: 105
+  DANDI-LAYOUT: 13
+2026-12-20 12:48:10,930 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.47.50Z-4011.log
+2026-12-20 12:48:11,755 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.48.11Z-8696.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
